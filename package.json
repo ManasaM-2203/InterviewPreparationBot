@@ -10,11 +10,15 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "compromise": "^14.14.4",
     "docx": "^9.5.1",
     "file-saver": "^2.0.5",
+    "keyword-extractor": "^0.0.28",
     "lucide-react": "^0.344.0",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react-dom": "^18.3.1",
+    "sentiment": "^5.0.2",
+    "write-good": "^1.0.8"
   },
   "devDependencies": {
     "@eslint/js": "^9.9.1",
